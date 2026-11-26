@@ -1,6 +1,12 @@
-Geländedarstellung und 3D Datenvisualisierung
-
+Geländedarstellung und 3D Datenvisualisierung:
 Projekte:
+
+
+
+Geländedarstellung Nevado de Toluca:
+<img width="660" height="373" alt="Screenshot 2026-11-26 213724" src="https://github.com/user-attachments/assets/b087a4e8-ae04-4942-92b4-fd91f74c6cac" />
+
+
 
 Reliefkarte Japan:
 <img width="533" height="385" alt="Screenshot 2026-11-19 173643" src="https://github.com/user-attachments/assets/557729ee-d786-41c3-919f-dc8943241eae" />
