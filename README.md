@@ -25,6 +25,7 @@ Illuminated Chloropleth Map:
 <img width="726" height="383" alt="Screenshot 2026-11-19 172008" src="https://github.com/user-attachments/assets/9996e86b-ea70-4800-8d9c-f65ec3c1435d" />
 
 
+
 Spike Map:
 <img width="556" height="389" alt="spike_map (1)" src="https://github.com/user-attachments/assets/8a838d08-a0dc-417a-8bf7-f7b0c81317fc" />
 
@@ -47,8 +48,9 @@ Berlin Local Scene:
 
 
 
-3D Visualisierung mehr-dimensionaler Daten:
-<img width="2480" height="3508" alt="Layout1" src="https://github.com/user-attachments/assets/487d6e64-f373-43b1-8067-8a5b25764b0d" />
+
+
+3D Visualisierung mehr-dimensionaler Daten:<img width="2480" height="3508" alt="Layout1" src="https://github.com/user-attachments/assets/487d6e64-f373-43b1-8067-8a5b25764b0d" />
 <img width="2480" height="3508" alt="Layout3" src="https://github.com/user-attachments/assets/7c84fb1e-aed0-4137-a80a-cbdb095057fc" />
 
 
