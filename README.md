@@ -46,13 +46,15 @@ Berlin Local Scene:
 
 
 
-Global Scenes:
-<img width="2480" height="3508" alt="Layout2" src="https://github.com/user-attachments/assets/6a776cb7-7f94-4aaf-a014-6f0c762cd7f6" />
-
 
 3D Visualisierung mehr-dimensionaler Daten:
 <img width="2480" height="3508" alt="Layout1" src="https://github.com/user-attachments/assets/487d6e64-f373-43b1-8067-8a5b25764b0d" />
 <img width="2480" height="3508" alt="Layout3" src="https://github.com/user-attachments/assets/7c84fb1e-aed0-4137-a80a-cbdb095057fc" />
+
+
+Global Scenes:
+<img width="3508" height="2480" alt="Layout5" src="https://github.com/user-attachments/assets/a10339e8-9c5f-4cab-8321-69b969a6daa0" />
+
 
 
 
