@@ -1,4 +1,4 @@
-Geländedarstellung und 3D Datenvisualisierung:
+Geländedarstellung und 3D Datenvisualisierung
 Projekte:
 
 
