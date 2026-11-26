@@ -10,7 +10,7 @@ Reliefkarte Deutschland/ Höhenschichten Isolinien:
 <img width="353" height="502" alt="Screenshot 2026-11-19 185158" src="https://github.com/user-attachments/assets/2951673c-3ebf-43a6-b439-656783283cab" />
 
 
-Berlin Brandenburg, Höhenschichten und Konturen:
+Berlin Brandenburg, Relief & Konturen:
 <img width="504" height="386" alt="Screenshot 2026-11-19 181655" src="https://github.com/user-attachments/assets/2d7867ed-3664-45bc-915b-26b0df1146ca" />
 <img width="334" height="351" alt="Screenshot 2026-11-19 181627" src="https://github.com/user-attachments/assets/9cd412e4-b994-42c8-adc4-201087e53ded" />
 
