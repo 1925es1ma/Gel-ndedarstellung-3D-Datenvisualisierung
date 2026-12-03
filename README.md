@@ -67,7 +67,7 @@ Volumen:
 <img width="3508" height="2480" alt="Layout6" src="https://github.com/user-attachments/assets/5805539c-f767-4e8b-b9e4-9061a97c8def" />
 
 
-Global Scenes Kreisdiagramm/ Punktkreise/ Zylinder : Drogenkonsum in Europa
+Global Scenes Kreisdiagramm/ Punkte / Zylinder : Drogenkonsum in Europa
 <img width="3508" height="2480" alt="Piechart" src="https://github.com/user-attachments/assets/8979d993-39a6-4e77-822f-3859256751a6" />
 <img width="3508" height="2480" alt="Layout2" src="https://github.com/user-attachments/assets/5c85a84e-eb29-4ca4-910f-b2ff0245b51b" />
 <img width="3508" height="2480" alt="Layout" src="https://github.com/user-attachments/assets/c93fc66e-bb0a-4759-91ee-04eec57bb58d" />
