@@ -22,7 +22,7 @@ Berlin Brandenburg, Relief & Konturen:
 
 
 
-Berlin Konturmodell:
+Berlin Tanaka-Konturmodell:
 <img width="733" height="385" alt="Screenshot 2026-11-19 171332" src="https://github.com/user-attachments/assets/e1c33ccd-0754-445c-98f2-674c80608b4b" />
 <img width="743" height="378" alt="Screenshot 2026-11-19 171254" src="https://github.com/user-attachments/assets/f92f8672-1e1e-48ec-b109-95b835e1aa4e" />
 
